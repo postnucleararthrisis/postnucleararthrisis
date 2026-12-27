@@ -15,7 +15,7 @@
 </div> 
 
 
-<p align="center">c+h always unless stated otherwise , dnc my skins (light inspo is fine !)</p>
+<p align="center">int and c+h always unless stated otherwise , dnc my skins (light inspo is fine !)</p>
 
 this is random but please avoid using the yawning emote around me. 
 if you have a problem with me be mature and talk to me about it instead of putting me in your DNI list or something, ty! 
