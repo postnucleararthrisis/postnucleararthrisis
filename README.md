@@ -3,6 +3,7 @@
 
 
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/8f155d39-f341-4001-ad6a-0e87b528cc63" />
+<p align="center">· · ─── ꒰ঌ·✦·໒꒱ ─── · ·<p/>
 
 <div align="center">
   <a href="https://nukleo.straw.page"> strawpage </a>
