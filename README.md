@@ -23,6 +23,9 @@
   <a href="https://www.tiktok.com/@postnucleararthrisis"> tiktok </a>
 </div> 
 
+<div align="center">
+  <a href="https://artfight.net/~PostNuclear"> artfight </a>
+</div> 
 
 <p align="center">int and c+h always unless stated otherwise , dnc my skins (light inspo is fine!)</p>
 
@@ -33,7 +36,7 @@ if you have a problem with me be mature and talk to me about it, ty!
 ![image](https://media.tenor.com/GSz6LhaOMqIAAAAi/legs-undertale.gif) i have no clue how to center gifs and stuff so he's staying here
 
 
-<p align="center">_ _ _ _ _ _ _<p/>
+<p align="center">_ _ _ _ _ _ _ _ _ _<p/>
 <p align="center">CUT HERE<p/>
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=312xikg4gsd35z37bktlpddprsd4&cover_image=true&theme=spotify-embed&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&mode=dark&bar_color=ffffff&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=312xikg4gsd35z37bktlpddprsd4&redirect=true)
