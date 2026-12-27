@@ -10,7 +10,7 @@
 
 
 <div align="center">
-  <a href="(https://postnuclear.atabook.org/)"> atabook </a>
+  <a href="https://postnuclear.atabook.org/"> atabook </a>
 </div> 
 
 
