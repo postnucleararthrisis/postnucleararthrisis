@@ -30,7 +30,7 @@
 if you have a problem with me be mature and talk to me about it, ty! 
 
 
-![image](https://media.tenor.com/GSz6LhaOMqIAAAAi/legs-undertale.gif)
+![image](https://media.tenor.com/GSz6LhaOMqIAAAAi/legs-undertale.gif) i have no clue how to center gifs and stuff so he's staying here
 
 
 <p align="center">_ _ _ _ _ _ _<p/>
