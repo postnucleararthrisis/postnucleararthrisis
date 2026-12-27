@@ -9,6 +9,10 @@
   <a href="https://nukleo.straw.page"> strawpage </a>
 </div> 
 
+<div align="center">
+  <a href="https://pronouns.cc/@postnucleararthrisis"> pronouns.cc </a>
+</div> 
+
 
 <div align="center">
   <a href="https://postnuclear.atabook.org/"> atabook </a>
