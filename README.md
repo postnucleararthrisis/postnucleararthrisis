@@ -23,6 +23,10 @@ if you have a problem with me be mature and talk to me about it instead of putti
 
 ![image](https://media.tenor.com/GSz6LhaOMqIAAAAi/legs-undertale.gif)
 
+
+<p align="center">_ _ _ _ _ _ _<p/>
+<p align="center">CUT HERE<p/>
+
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=312xikg4gsd35z37bktlpddprsd4&cover_image=true&theme=spotify-embed&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&mode=dark&bar_color=ffffff&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=312xikg4gsd35z37bktlpddprsd4&redirect=true)
 
 <img width="1080" height="360" alt="image" src="https://github.com/user-attachments/assets/601218b8-a082-4d95-8424-05595f5188da" />
