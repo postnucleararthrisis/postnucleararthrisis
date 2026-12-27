@@ -2,13 +2,11 @@
 
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=312xikg4gsd35z37bktlpddprsd4&cover_image=true&theme=spotify-embed&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&mode=dark&bar_color=ffffff&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=312xikg4gsd35z37bktlpddprsd4&redirect=true)
-<img width="1001" height="291" alt="image" src="https://github.com/user-attachments/assets/32056889-c12f-40b3-a869-90aeefd864be" />
+
 
 im working on my strawpage #trust
 
-**BYI:**
-i ALWAYS match the energy of who i'm talking to; i occasionally use tone indicators and may need them from time to time; i may be awkward at first and i tend to interact with more talkative people; i might have mood swings and text drily if i'm upset; it's VERY likely that i'll avoid you if we just became friends, it's most likely not your fault. DO NOT TALK TO ME ABOUT ANYTHING REGARDING V*MIT. also this is random but please avoid using the yawning emote around me. 
-
+ this is random but please avoid using the yawning emote around me. 
 if you have a problem with me be mature and talk to me about it instead of putting me in your DNI list or something, ty! 
 
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/8f155d39-f341-4001-ad6a-0e87b528cc63" />
@@ -26,22 +24,11 @@ if you have a problem with me be mature and talk to me about it instead of putti
 
 ; do not copy my skins and please do not hide unless friends ^^ (LIGHT inspo is fine!)
 
-; see my pronouns.cc for all my fandoms + DNI list
-
 ; i follow cool people, people with my same interests (block if unwanted) and my friendz!!! :P
 
 ![image](https://media.tenor.com/GSz6LhaOMqIAAAAi/legs-undertale.gif)
 
 <img width="1080" height="360" alt="image" src="https://github.com/user-attachments/assets/601218b8-a082-4d95-8424-05595f5188da" />
-
-
-
-
-![image](https://media1.tenor.com/m/1jsU9Kldu5YAAAAd/bna-brand-new-animal.gif)
-
-
-
-
 
 
 <img width="425" height="285" alt="Screenshot (2106)" src="https://github.com/user-attachments/assets/e800679b-6e3a-43af-83c4-8249ef156614" />
