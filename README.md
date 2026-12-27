@@ -19,6 +19,11 @@
 </div> 
 
 
+<div align="center">
+  <a href="https://www.tiktok.com/@postnucleararthrisis"> tiktok </a>
+</div> 
+
+
 <p align="center">int and c+h always unless stated otherwise , dnc my skins (light inspo is fine !)</p>
 
 this is random but please avoid using the yawning emote around me. 
