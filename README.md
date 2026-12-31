@@ -27,7 +27,7 @@
   <a href="https://artfight.net/~PostNuclear"> artfight </a>
 </div> 
 
-<p align="center">int and c+h always encouraged unless stated otherwise , dnc my skins (light inspo is fine!)</p>
+<p align="center">int and c+h always encouraged unless stated otherwise , dnc my skins (light inspo is fine!), do not cover me unless friends</p>
 
 <p align="center">please read my strawpage byi and avoid using the yawning emote around me. 
 if you have a problem with me be mature and talk to me about it, ty! 
